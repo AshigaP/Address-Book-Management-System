@@ -3,6 +3,9 @@
 ## About the Project
 The Address Book Management System is a console-based application developed using C programming. It is designed to manage contact information efficiently through various operations.
 
+## Objective
+To develop a simple and efficient contact management application while implementing fundamental C programming concepts.
+
 ## Features
 - Add new contacts
 - Search for contacts
@@ -26,9 +29,6 @@ The Address Book Management System is a console-based application developed usin
 - Structures
 - File Operations
 
-## Objective
-To develop a simple and efficient contact management application while implementing fundamental C programming concepts.
 
-## Project Type
-Console-Based Application
+
 
